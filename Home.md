@@ -1,0 +1,7 @@
+## vad har jag gjort?
+Idag har jag börjat skissa på min kontaktlista och tillhörande databas. jag började med att fundera på vad jag skulle göra och kom fram till att jag ska göra en hemsida där folk kan lägga till varandra som kontakter. När jag hade iden skrev jag ner det i min projektbeskrivning under idébeskrivning. Efter detta började jag fundera på hur det ska fungera. Jag bestämde mig då för att jag ska ha 2 olika databaser där en håller koll på alla användare som finns och en håller koll på användare och de användare dom har lagt till. Allt detta skrev jag sedan in i min projektbeskrivning under funktionalitet. 
+## Vad var svårt? / Vad hade jag problem med?
+Det var lite svårt att tänka ur funktionaliteten kring databaserna och hur allt skulle fungera tillsammans. Men efter lite hjälpa av David och prat med en kamrat så gick allting bra. Jag hade också lite problem med att bestämma mig för ett tillvägagångssätt då jag bytte funktionalitet ca tre gånger innan jag slutligen bestämde mig.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fylla i min databas och börja skriva kod i min app.rb. Jag vill även börja arbeta på mina olika views för att få en översikt hur allting kommer se ut. 
